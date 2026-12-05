@@ -17,6 +17,7 @@ Challenge myself by Solving Complex problem for 60 Days in Leetcode with consist
 | [3120-count-the-number-of-special-characters-i](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 ## Array
@@ -141,6 +142,7 @@ Challenge myself by Solving Complex problem for 60 Days in Leetcode with consist
 | [2553-separate-the-digits-in-an-array](https://github.com/faizananis/60DaysOfLeetcode/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [3360-stone-removal-game](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 ## Sliding Window
@@ -164,6 +166,7 @@ Challenge myself by Solving Complex problem for 60 Days in Leetcode with consist
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/faizananis/60DaysOfLeetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
