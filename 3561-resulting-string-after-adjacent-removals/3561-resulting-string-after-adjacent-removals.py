@@ -1,0 +1,13 @@
+class Solution:
+    def resultingString(self, s: str) -> str:
+        stack=[]
+        for i in range(len(s)):
+            if stack:
+                if abs(ord(stack[-1])-ord(s[i]))==1 or abs(ord(stack[-1])-ord(s[i]))==25:
+                    stack.pop()
+                else:
+                    stack.append(s[i])
+            else:
+                stack.append(s[i])
+        return "".join(stack)
+            
