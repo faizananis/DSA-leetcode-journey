@@ -51,6 +51,7 @@ Challenge myself by Solving Complex problem for 60 Days in Leetcode with consist
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -63,6 +64,7 @@ Challenge myself by Solving Complex problem for 60 Days in Leetcode with consist
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/faizananis/60DaysOfLeetcode/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -120,6 +122,7 @@ Challenge myself by Solving Complex problem for 60 Days in Leetcode with consist
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/faizananis/60DaysOfLeetcode/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
 | [3536-maximum-product-of-two-digits](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -148,6 +151,7 @@ Challenge myself by Solving Complex problem for 60 Days in Leetcode with consist
 | [3561-resulting-string-after-adjacent-removals](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/faizananis/60DaysOfLeetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
