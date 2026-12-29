@@ -126,6 +126,7 @@ Challenge myself by Solving Complex problem for 60 Days in Leetcode with consist
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/faizananis/60DaysOfLeetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0396-rotate-function](https://github.com/faizananis/60DaysOfLeetcode/tree/main/0396-rotate-function/) | Medium |
 | [0877-stone-game](https://github.com/faizananis/60DaysOfLeetcode/tree/main/0877-stone-game/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/faizananis/60DaysOfLeetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
