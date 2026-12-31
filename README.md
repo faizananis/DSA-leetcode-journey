@@ -215,6 +215,7 @@ Challenge myself by Solving Complex problem for 60 Days in Leetcode with consist
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/faizananis/60DaysOfLeetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/faizananis/60DaysOfLeetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
